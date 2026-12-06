@@ -1,0 +1,9 @@
+text
+"Temperature sensors must be calibrated before first use and every six months thereafter."
+"A sensor that fails calibration must be removed from service until it passes recalibration. Its readings cannot be used to approve a test."
+"Before starting a pump test, inspect the coolant connections and emergency stop. Confirm that all required sensors have valid calibration records."
+"If the bearing temperature exceeds 80 C, stop the test immediately and allow the pump to cool. Record the alarm and notify the test supervisor."
+"After an overheating alarm, restart is permitted only after the cause has been investigated and the test supervisor has approved it. Cooling down alone is insufficient."
+"A test with missing temperature readings is inconclusive. Repeat it after restoring the sensor. Missing readings must not be treated as zero."
+"A test report must include the machine identifier, test conditions, measured values, and alarms. State the outcome and any limitations."
+"The test supervisor approves the final report after checking the evidence and sensor calibration records."

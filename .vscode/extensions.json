@@ -1,0 +1,11 @@
+{
+    "recommendations": [
+        // Python essentials
+        "charliermarsh.ruff",
+        "EditorConfig.EditorConfig"
+    ],
+    "unwantedRecommendations": [
+        "ms-python.autopep8",
+        "ms-python.black-formatter"
+    ]
+}
